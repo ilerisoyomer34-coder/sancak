@@ -77,3 +77,10 @@ body.dik #harita{width:96px;height:96px}.dik #ust{left:calc(118px + var(--sl));r
 
 #halka{position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;opacity:0;transform:translate(-50%,-50%) scale(1.7);background:conic-gradient(from 20deg,#fff 0 50deg,#0000 50deg 90deg,#fff 90deg 140deg,#0000 140deg 180deg,#fff 180deg 230deg,#0000 230deg 270deg,#fff 270deg 320deg,#0000 320deg);-webkit-mask:radial-gradient(circle,#0000 19px,#000 19.6px 21.4px,#0000 22px);mask:radial-gradient(circle,#0000 19px,#000 19.6px 21.4px,#0000 22px);filter:drop-shadow(0 0 1.5px #000)}#halka.t{background:#ffd27a}#halka.e{background:#ff4b3a}
 #mesafe{position:absolute;left:40px;top:14px;white-space:nowrap;color:#fff;font:600 13px/1 Inter,system-ui,sans-serif;text-shadow:0 0 3px #000,0 1px 2px #000;opacity:0}
+/* logo */
+#menu h1.logo,#yukle h1.logo{background:none;filter:none;color:inherit;font-size:0;line-height:0;letter-spacing:0;margin:0;-webkit-text-fill-color:currentColor}
+.logo img{display:block;width:auto;height:clamp(150px,40vh,400px);max-width:min(84vw,620px);object-fit:contain;object-position:0 50%;filter:drop-shadow(0 10px 26px rgba(0,0,0,.6));transition:height .25s}
+#menu.pan .logo img{height:clamp(74px,17vh,150px)}#menu header{margin-bottom:clamp(8px,3vh,28px)}
+#yukle .logo img{height:clamp(120px,32vh,300px);margin:0 auto 10px;object-position:50% 50%}
+
+@media(max-height:480px) and (orientation:landscape){#menu .logo img{height:clamp(96px,30vh,140px)}#menu header{margin-bottom:6px}#menu:not(.pan) #ana button{min-height:0;height:38px;padding-top:0;padding-bottom:0;font-size:17px;margin-top:0;margin-bottom:0}#menu:not(.pan) #ana button:first-child{height:46px;font-size:22px}#menu:not(.pan) #ana{gap:2px}}

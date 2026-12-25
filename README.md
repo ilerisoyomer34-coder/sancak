@@ -1,3 +1,5 @@
+<p align="center"><img src="a/m/logo.webp" width="560" alt="Sancak: Yeniçeri Savaşları"></p>
+
 # Sancak: Yeniçeri Savaşları
 
 Tarayıcıda oynanan üç boyutlu orta çağ savaş oyunu. Bilgisayarda ve telefonda çalışır, kurulum gerekmez.
