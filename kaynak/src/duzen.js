@@ -1,6 +1,6 @@
 // Saf düzeni: bölükler saf tutar, adım uydurarak yürür, okçular birlikte atar, hücum emriyle dağılıp dövüşür
 import {G,BUS,clamp,lerp,rnd,wrap,damp,dampA} from './core.js';
-const SIRA={yeniceri:0,tapinak:0,sipahi:1,sovalye:1,azap:2,muhafiz:2,okcu:3,kemankes:3,komutan:-1}; const EN=1.14,DER=1.36,o={x:0,z:0}; let no=1;
+const SIRA={aga:-1,mithril:-1,mithrilh:-1,yeniceri:0,tapinak:0,sipahi:1,sovalye:1,azap:2,muhafiz:2,okcu:3,kemankes:3,komutan:-1}; const EN=1.14,DER=1.36,o={x:0,z:0}; let no=1;
 const gorus=(a,b)=>{const W=G.world,n=Math.ceil(Math.hypot(b.x-a.x,b.z-a.z)/1.6);for(let i=1;i<n;i++){const t=i/n,k=W.cell(lerp(a.x,b.x,t),lerp(a.z,b.z,t));if(k<0||W.nb[k]===1&&W.T.slope(lerp(a.x,b.x,t),lerp(a.z,b.z,t))<.8||(W.nb[k]===2&&!W.gateOpen))return 0}return 1};
 export class Boluk{
   constructor(team,x,z,yaw,o={}){ this.id=no++;this.team=team;this.x=x;this.z=z;this.yaw=yaw;this.u=[];this.st=o.st||'bekle';this.t=0;this.hz=0;this.kol=o.kol||5;this.k=this.kol;this.et=rnd(.4);this.sq=o.sq||0;this.goal=null;this.volT=0;this.bek=o.bek||0;this.dE=999;this.geri=0;this.yT=0 }

@@ -1,6 +1,6 @@
 import {XY,EN,BOY} from './yon.js';
 // "Savaşçını hazırla" ekranı: sınıf, zırh, silah, sakal ve at seçimi. 3B görüntü otag.js'ten gelir.
-import {clamp,BUS} from './core.js'; import {SINIF,SAFLAR} from './units.js'; import {PARCA,KUMAS,SAC,SAKAL,DON,SILAH,SAD,SOZU,kitAl,kitYaz,atAl,atYaz,ozellik} from './kusam.js';
+import {clamp,BUS} from './core.js'; import {SINIF,SAFLAR} from './units.js'; import {TEK,PARCA,KUMAS,SAC,SAKAL,DON,SILAH,SAD,SOZU,kitAl,kitYaz,atAl,atYaz,ozellik} from './kusam.js';
 const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!==undefined)e.innerHTML=h;return e}; const css=c=>'rgb('+c.map(v=>Math.round(255*Math.pow(Math.min(1,v*1.25),1/2.2))).join()+')';
 const SOL=[['bas','Başlık'],['govde','Zırh'],['kol','Kolluk'],['ayak','Çizme']],SAG=[['silah','Silah'],['kalkan','Kalkan'],['sakal','Sakal'],['at','At']];
 export class Kur{
@@ -10,7 +10,7 @@ export class Kur{
     this.tus=e=>{if(e.key==='Escape'){this.yuva?this.sec(null):this.kapat()}else if(e.key==='ArrowLeft')o.yv=-2.4;else if(e.key==='ArrowRight')o.yv=2.4}; addEventListener('keydown',this.tus); this.boy=()=>this.olc(); addEventListener('resize',this.boy); this.ciz() }
   kapat(){ removeEventListener('keydown',this.tus);removeEventListener('resize',this.boy); this.kok.remove();this.kok=null;this.ui.sel.c=this.cls;this.ui.save();BUS.emit('ui'); this.app.menu() }
   sinif(d){ const L=SAFLAR[1];this.cls=L[(L.indexOf(this.cls)+d+L.length)%L.length];this.kit=kitAl(this.cls);this.yuva=this.yuva&&!this.var(this.yuva)?null:this.yuva;this.o.kur(this.cls,this.kit,this.at);BUS.emit('ui');this.ciz() }
-  var(y){ return y!=='kalkan'||SINIF[this.cls].sh }
+  var(y){ if(TEK[this.cls]&&y!=='silah'&&y!=='at'&&y!=='kalkan')return false; return y!=='kalkan'||SINIF[this.cls].sh }
   resim(y){ const k=this.kit; if(y==='silah')return k.silah;if(y==='kalkan')return k.kalkan?'kalkan':null;if(y==='sakal')return k.sakal;if(y==='at')return'at_'+this.at;return k[y] }
   secenek(y){ const C=this.cls,k=this.kit; if(y==='silah')return SILAH[C].map(s=>[s,s,SAD[s],SOZU[s]]);if(y==='kalkan')return[[1,'kalkan','Kalkan','Okları tutar'],[0,null,'Kalkansız','Daha çevik']];if(y==='sakal')return Object.entries(SAKAL).map(([s,a])=>[s,s,a,'']);if(y==='at')return Object.entries(DON).map(([s,[a]])=>[s,'at_'+s,a,'']); const L=Object.entries(PARCA).filter(([,p])=>p.yuva===y).map(([s,p])=>[s,s,p.ad,'Koruma '+Math.round(p.z*100)]); if(y==='kol')L.push([null,null,'Kolluksuz','Daha hafif']); return L }
   deger(y){ return y==='at'?this.at:this.kit[y] }

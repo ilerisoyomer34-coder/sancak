@@ -11,6 +11,8 @@ Oyunda kullanılan, başkalarına ait açık lisanslı parçalar. Bu liste oyund
 | Armored Horse | naminoff | [CC BY 4.0, oyun için uyarlandı](https://sketchfab.com/3d-models/armored-horse-98c3f1c40a6b422dba76bf5403e0a3d8) |
 | knight | sanyaork | [CC BY 4.0, oyun için uyarlandı](https://sketchfab.com/3d-models/knight-b05342642ee1475985c746a5b64332fc) |
 | Medieval knight | 3dUVpro | [CC BY 4.0, oyun için uyarlandı](https://sketchfab.com/3d-models/medieval-knight-1629b56db814401aaf7f3868f0577472) |
+| Ottoman Janissary | Miniatures-With-Personality | [CC BY 4.0, iskelete bağlandı, sadeleştirildi, tüfeği çıkarıldı](https://sketchfab.com/3d-models/ottoman-janissary-eaa4145af3d54bc0b807530c1b5fa81d) |
+| Mastercraft Mithril Armor set for Beyond Skyrim2 | Royraj Vichaidit | [CC BY 4.0, iskelete bağlandı, sadeleştirildi, pelerini yeniden biçildi](https://sketchfab.com/3d-models/mastercraft-mithril-armor-set-for-beyond-skyrim2-3ae9057e840e4da0bf05269865c29c91) |
 | Templar Knight (rigged, game-ready) | everlasting17th | [CC BY 4.0, oyun için uyarlandı](https://sketchfab.com/3d-models/templar-knight-rigged-game-ready-e57edad1bb8e4dbd8573f85695ceecde) |
 | Yatagan Sword | AtaTan | [CC BY 4.0, oyun için uyarlandı](https://sketchfab.com/3d-models/yatagan-sword-97cae5949b3e479c9e2af12e19f15600) |
 | Middle eastern saber shamshir | zstyle (Alexei Zdioruk) | [CC BY 4.0, oyun için uyarlandı](https://sketchfab.com/3d-models/middle-eastern-saber-shamshir-f94a6804033d4bef95ef7fc719ee5cd7) |

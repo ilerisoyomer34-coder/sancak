@@ -9,7 +9,7 @@ Tarayıcıda oynanan üç boyutlu orta çağ savaş oyunu. Bilgisayarda ve telef
 ## Neler var
 - Kale kuşatması, fetih, meydan muharebesi ve Er Meydanı düellosu
 - 7 harita: Niğbolu, Rodos, Balkan Geçidi, Varna, Kosova, Karanlık Orman, Er Meydanı
-- Yeniçeri, okçu, azap ve sipahi sınıfları; at, top ve havan topu
+- Yeniçeri, okçu, azap, sipahi, Yeniçeri Ağası ve Mithril Savaşçı sınıfları; at, top ve havan topu
 - Botlara karşı ya da oda koduyla arkadaşınla oynama
 - Gerçek fizik motoru, birinci ve üçüncü şahıs kamera
 
